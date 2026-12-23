@@ -1,5 +1,7 @@
 # AGENTS.md
 
+@CONTRIBUTING.md
+
 Guidance for coding agents working in this repository.
 
 ## What this is
@@ -9,8 +11,6 @@ Steam Quick Access menu, by hand or automatically on boot and resume. A Python b
 (`main.py` adapting the `wake_dispatch` package in `py_modules/`) does all networking,
 storage and automation; the React panel (`src/`) only calls it. It ships as
 `wake-dispatch.zip` on GitHub Releases, not through the Decky plugin store.
-
-Build, test, and lint commands live in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - Backend callables, on-disk files and behaviour rules:
   [`docs/CONTRACT.md`](docs/CONTRACT.md). Read it before changing `main.py`, `src/api.ts`
